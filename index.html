@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karim Walid Hamed Mustafa — ASP.NET Core Backend Developer. Portfolio showcasing enterprise-grade backend systems, RESTful APIs, and clean architecture.">
+  <meta name="keywords" content="ASP.NET Core, Backend Developer, C#, Entity Framework, SQL Server, Redis, Cairo, Egypt">
+  <meta name="author" content="Karim Walid Hamed Mustafa">
+  <meta property="og:title" content="Karim Walid — ASP.NET Core Backend Developer">
+  <meta property="og:description" content="Enterprise backend engineering — RESTful APIs, Clean Architecture, Distributed Systems.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M11 6v20' stroke='%234f46e5' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M12 16l10-10' stroke='%236366f1' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M12 16l10 10' stroke='%23a855f7' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Karim Walid</title>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- STICKY NAVIGATION -->
+  <!-- ============================================ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="nav-logo-text">Karim Walid</span>
+      </a>
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#services" class="nav-link">Services</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <!-- ============================================ -->
+  <!-- HERO SECTION -->
+  <!-- ============================================ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">ASP.NET Core Backend Developer</div>
+      <h1 class="hero-title reveal">
+        Hi, I'm <span class="hero-name">Karim Walid</span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        I build <span class="typing" id="typing"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc reveal">
+        Architecting enterprise-grade backend systems with clean code, robust APIs, and
+        scalable infrastructure.
+      </p>
+      <div class="hero-social reveal">
+        <a href="https://www.linkedin.com/in/elkariem" class="hero-social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/elkariem" class="hero-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=elkarim.online@gmail.com" class="btn btn-secondary" target="_blank">
+          <span>Get in Touch</span>
+        </a>
+      </div>
+
+    </div>
+    <div class="hero-scroll">
+      <a href="#about" aria-label="Scroll to about section">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">The Developer Behind the Code</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-glass-card about-summary reveal">
+          <i class="fas fa-quote-left about-summary-icon"></i>
+          <p class="about-text">
+            ASP.NET Core Backend Developer with hands-on experience building scalable
+            RESTful APIs using <strong>C#</strong>, <strong>ASP.NET Core</strong>,
+            <strong>Entity Framework Core</strong>, <strong>SQL Server</strong>, and
+            <strong>Redis</strong>. Skilled in <strong>Onion Architecture</strong>,
+            <strong>SOLID principles</strong>, and industry-standard design patterns.
+            Built an enterprise-style E-Commerce backend featuring JWT Authentication,
+            Authorization, Middleware, Global Exception Handling, Redis caching,
+            AutoMapper, Fluent API, Repository, Unit of Work, Specification, and
+            Builder patterns. Passionate about writing clean, maintainable, and
+            scalable backend applications.
+          </p>
+        </div>
+        <div class="about-glass-row">
+          <div class="about-glass-card about-info-card reveal">
+            <div class="about-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <span class="about-info-label">Location</span>
+            <span class="about-info-value">Cairo, Egypt</span>
+          </div>
+          <div class="about-glass-card about-info-card reveal">
+            <div class="about-info-icon"><i class="fas fa-envelope"></i></div>
+            <span class="about-info-label">Email</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=elkarim.online@gmail.com" target="_blank" class="about-info-value">elkarim.online@gmail.com</a>
+          </div>
+          <div class="about-glass-card about-info-card reveal">
+            <div class="about-info-icon"><i class="fas fa-phone"></i></div>
+            <span class="about-info-label">Phone</span>
+            <a href="tel:+201119394983" class="about-info-value">+20 1119394983</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SKILLS SECTION -->
+  <!-- ============================================ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">Technologies & Expertise</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Programming Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">C#</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">C / C++</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Backend</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">ASP.NET Core Web API</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">ASP.NET Core MVC</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">LINQ</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">REST APIs</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Entity Framework Core</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architecture -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Architecture & Design Patterns</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Onion Architecture</span>
+            <span class="skill-tag">N-Tier</span>
+            <span class="skill-tag">SOLID</span>
+            <span class="skill-tag">Repository</span>
+            <span class="skill-tag">Unit of Work</span>
+            <span class="skill-tag">Specification</span>
+            <span class="skill-tag">Builder</span>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Database</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">ERD</span>
+            <span class="skill-tag">Schema Design</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Swagger</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">AI-Assisted Development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- PROJECTS SECTION -->
+  <!-- ============================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Featured Work</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-card-glow"></div>
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <div class="project-badge">Enterprise</div>
+          </div>
+          <h3 class="project-title">Muzoon Enterprise E-Commerce Platform</h3>
+          <p class="project-desc">
+            A full-featured enterprise e-commerce backend built with ASP.NET Core 8,
+            demonstrating production-grade architecture, security, and performance
+            patterns. Features include a complete product catalog with pagination,
+            filtering, sorting, and search; a Redis-powered shopping basket;
+            JWT-based authentication with role-based authorization; and a layered
+            architecture that enforces separation of concerns.
+          </p>
+          <div class="project-tech">
+            <span>ASP.NET Core 8</span>
+            <span>EF Core</span>
+            <span>SQL Server</span>
+            <span>Redis</span>
+            <span>JWT</span>
+            <span>Identity</span>
+          </div>
+          <ul class="project-features">
+            <li><i class="fas fa-check"></i> Onion Architecture & SOLID Principles</li>
+            <li><i class="fas fa-check"></i> Repository, Unit of Work & Specification Patterns</li>
+            <li><i class="fas fa-check"></i> Redis Distributed Caching & Basket</li>
+            <li><i class="fas fa-check"></i> Global Exception Handling & Middleware</li>
+            <li><i class="fas fa-check"></i> AutoMapper & Fluent API Configuration</li>
+            <li><i class="fas fa-check"></i> Swagger Documentation & Async Programming</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/elkariem/Muzoon" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- EDUCATION SECTION -->
+  <!-- ============================================ -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Education</span>
+        <h2 class="section-title">Academic Background</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-header">
+          <div class="edu-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="edu-meta">
+            <h3 class="edu-school">Misr University for Science and Technology</h3>
+            <span class="edu-degree">Bachelor of Computer Science</span>
+          </div>
+        </div>
+        <div class="edu-details">
+          <div class="edu-detail">
+            <span class="edu-detail-label">Expected Graduation</span>
+            <span class="edu-detail-value">June 2028</span>
+          </div>
+          <div class="edu-detail">
+            <span class="edu-detail-label">GPA</span>
+            <span class="edu-detail-value">3.51 / 4.00</span>
+          </div>
+        </div>
+        <div class="edu-coursework">
+          <h4>Relevant Coursework</h4>
+          <div class="edu-tags">
+            <span>OOP</span>
+            <span>Data Structures</span>
+            <span>Algorithms</span>
+            <span>Database Systems</span>
+            <span>Software Engineering</span>
+            <span>Web Development</span>
+          </div>
+        </div>
+        <div class="edu-learning">
+          <h4>Currently Learning</h4>
+          <div class="edu-tags">
+            <span>Docker</span>
+            <span>Advanced SQL</span>
+          </div>
+        </div>
+        <div class="edu-languages">
+          <h4>Languages</h4>
+          <div class="edu-lang-list">
+            <div class="edu-lang-item">
+              <span class="edu-lang-name">Arabic</span>
+              <span class="edu-lang-level">Native</span>
+            </div>
+            <div class="edu-lang-item">
+              <span class="edu-lang-name">English</span>
+              <span class="edu-lang-level">Intermediate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICES SECTION -->
+  <!-- ============================================ -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Services</span>
+        <h2 class="section-title">What I Can Do For You</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-server"></i></div>
+          <h3 class="service-title">Backend API Development</h3>
+          <p class="service-desc">RESTful APIs built with ASP.NET Core, following clean architecture and industry best practices for scalability and maintainability.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3 class="service-title">Database Design</h3>
+          <p class="service-desc">Relational schema design, ERD modeling, query optimization, and stored procedures for SQL Server.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-rocket"></i></div>
+          <h3 class="service-title">Performance Optimization</h3>
+          <p class="service-desc">Identify and resolve bottlenecks with Redis caching, query tuning, async patterns, and efficient data access strategies.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-sitemap"></i></div>
+          <h3 class="service-title">System Architecture</h3>
+          <p class="service-desc">Design clean, layered architectures using Onion/N-Tier patterns with SOLID principles for long-term maintainability.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">Karim Walid</span>
+          <p class="footer-desc">ASP.NET Core Backend Developer — building clean, scalable, enterprise-grade systems.</p>
+          <div class="footer-availability">
+            <span class="footer-availability-dot"></span>
+            Available for opportunities
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Connect</h4>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/in/elkariem" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/elkariem" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+          </div>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=elkarim.online@gmail.com" target="_blank" class="footer-email-link">
+            <i class="fas fa-envelope"></i>
+            elkarim.online@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> Karim Walid. All rights reserved.</span>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
